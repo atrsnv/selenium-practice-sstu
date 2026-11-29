@@ -18,5 +18,7 @@ npm test
 ```
 
 отдельно html 
-open -a "Google Chrome" app/index.html
 
+```bash
+open -a "Google Chrome" app/index.html
+```
